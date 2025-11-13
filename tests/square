@@ -1,0 +1,7 @@
+#!/bin/bash
+
+if [[ "$1" == header ]]; then
+	echo "/1 1/"
+else
+	bc -e "scale=16" -e "$1 ^ 2"
+fi
